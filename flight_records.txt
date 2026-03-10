@@ -1,0 +1,20 @@
+
+Customer Name: n,mm.
+hkljg
+
+gjk
+
+
+Customer Name: archi
+---- Booking ----
+Destination: London
+Seats:
+2B 3C 
+Total: Rs 36000
+-------------------
+---- Booking ----
+Destination: New York
+Seats:
+1B 
+Total: Rs 20000
+-------------------
